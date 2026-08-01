@@ -1,8 +1,18 @@
-after creating project  one time - git init
+#1 after creating project  one time - git init
 
 git init
-git add README.md
+
+#2 every time i want to add something
+git add .
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/monjurox/HelloAugust.git
 git push -u origin main
+
+
+
+everytime changes something
+
+git add .
+git commit -m "comments"
+git push
